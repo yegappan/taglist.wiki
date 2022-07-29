@@ -1,6 +1,4 @@
 
-## Related tools
-
 * [Vim](https://vim8.org/)
 * [Universal Ctags](https://github.com/universal-ctags/ctags)
 * [Exuberant Ctags](https://ctags.sourceforge.net)
