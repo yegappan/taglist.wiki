@@ -1,4 +1,6 @@
 
+[Release History](https://github.com/yegappan/taglist/wiki/History)
+
 ## Features
 The taglist plugin provides the following features:
 * Displays the tags (functions, classes, structures, variables, etc.) defined in a file in a vertically or horizontally split Vim window.
